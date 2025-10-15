@@ -1,3 +1,42 @@
+# 🏭 Factory Design Pattern (Java)
+
+The **Factory Design Pattern** is a **creational pattern** that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created.
+
+---
+
+## ✅ Why Use Factory Pattern?
+
+- **Encapsulation of object creation**: Clients do not need to know how objects are created.
+- **Flexibility**: New object types can be added with minimal changes.
+- **Decoupling**: The client code is not tightly coupled to specific classes.
+
+---
+
+## 🔧 Real-World Analogy
+
+Think of a **Vehicle Factory**. You don’t build a car, truck, or bike yourself. You just tell the factory what type you want, and it gives you the correct object.
+
+---
+
+## 🧱 Steps to Implement
+
+1. **Define a `Vehicle` interface**
+2. **Create concrete classes**: `Car`, `Bike`, `Truck`
+3. **Implement a factory class**: `VehicleFactoryImpl`
+4. **Write a main class**: `FactoryPatternDemo`
+
+---
+
+## 🧩 Step 1: Vehicle Interface
+
+```java
+public interface Vehicle {
+    void manufacture();
+}
+
+---------------------------------
+
+
 Skip to content
 You said:
 design patterns in java
